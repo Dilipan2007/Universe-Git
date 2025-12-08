@@ -1,0 +1,8 @@
+so while defining tensors their components have to be defined as well
+A name, rank(k,l), components, optionally the metric shall be given
+use brackets for abstract notation: contracting, tensor products, addition. It should work with indices, co +ve, contra -ve
+use squares for components
+derivative operator, need to give the coordinate variables and should return a tensor
+define zero, metic and other tensors
+
+for conraction  bt tensors, can always define product then contraction within itself

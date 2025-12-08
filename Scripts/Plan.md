@@ -10,6 +10,10 @@
      > * For example: For a system conataining *N* particles then we have *3N* equations to solve. If the maximum order of the *3N* equations is *r*, we then have atmost _3N*r_ equations which we will give to the `solve_ivp` function of `scipy` to solve.  
      > * The _3N*r_ equations will symbolic in nature and only symbolically solved only once. With updated initial values, these are solved numerous times using a funtion inside `evolve` module, which uses `solve_ivp`.
 
+
+
+
+
 <mark>This is a highlighted text </mark>
 
 
